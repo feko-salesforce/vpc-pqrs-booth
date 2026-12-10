@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-10T05:57:28.699Z",
+  "details": {
+    "changes": {
+      "check_command": {
+        "from": null,
+        "to": "cd booth && npm ci --no-audit --no-fund && npm run check"
+      },
+      "merge_method": {
+        "from": "merge",
+        "to": "squash"
+      }
+    }
+  },
+  "human": "feko-salesforce",
+  "id": "a48a98b3-12a9-48dd-8741-ca0d8197c062",
+  "message": null,
+  "origin": "cli",
+  "session": null,
+  "task": null,
+  "type": "SETTINGS_CHANGED"
+}
