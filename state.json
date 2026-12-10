@@ -281,10 +281,10 @@
         "The exact package manager command and runtime version are pinned in `AGENTS.md`",
         "No feature code"
       ],
-      "acked_revision": 0,
+      "acked_revision": 1,
       "approved_sha": null,
       "area": "other",
-      "assignee": null,
+      "assignee": "feko-salesforce",
       "branch": "chore/bootstrap",
       "changed_fields": [],
       "created_at": "2026-12-10T04:48:11.722Z",
@@ -297,9 +297,12 @@
       "file_sha": "ed28f4dcff0fc841",
       "flags": [],
       "id": "bootstrap",
-      "last_event": null,
+      "last_event": "CLAIMED",
       "merged_sha": null,
-      "owner": null,
+      "owner": {
+        "human": "feko-salesforce",
+        "session": "feko-bootstrap-2353"
+      },
       "owns": [
         "*"
       ],
@@ -308,10 +311,10 @@
       "revision": 1,
       "split_from": null,
       "split_into": [],
-      "started_at": null,
-      "status": "todo",
+      "started_at": "2026-12-10T05:53:49.844Z",
+      "status": "in_progress",
       "title": "Bootstrap context and tooling",
-      "updated_at": "2026-12-10T04:48:11.722Z"
+      "updated_at": "2026-12-10T05:53:49.844Z"
     },
     "d360-unification": {
       "acceptance": [
