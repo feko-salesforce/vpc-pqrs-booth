@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-10T05:57:59.031Z",
+  "details": {
+    "changes": {
+      "docs": {
+        "from": [
+          "AGENTS.md",
+          "docs/PLAN.md",
+          "docs/ARCHITECTURE.md"
+        ],
+        "to": [
+          "AGENTS.md",
+          "docs/PRODUCT.md",
+          "docs/ARCHITECTURE.md",
+          "docs/decisions/ADR-0002-offline-booth-app.md"
+        ]
+      }
+    },
+    "revision": 2
+  },
+  "human": "feko-salesforce",
+  "id": "11766a90-6bbe-4792-8b84-82dc866902c9",
+  "message": null,
+  "origin": "cli",
+  "session": null,
+  "task": "booth-app-shell",
+  "type": "EDITED"
+}
