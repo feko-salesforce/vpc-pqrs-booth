@@ -35,6 +35,11 @@
         "color": "#0176D3",
         "id": "data360",
         "label": "Data 360"
+      },
+      {
+        "color": "#4A154B",
+        "id": "slack",
+        "label": "Slack"
       }
     ],
     "base": "main",

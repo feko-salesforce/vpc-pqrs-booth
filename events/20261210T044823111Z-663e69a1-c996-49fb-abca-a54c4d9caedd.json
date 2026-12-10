@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-10T04:48:23.111Z",
+  "details": {
+    "area": {
+      "color": "#4A154B",
+      "id": "slack",
+      "label": "Slack"
+    }
+  },
+  "human": "feko-salesforce",
+  "id": "663e69a1-c996-49fb-abca-a54c4d9caedd",
+  "message": null,
+  "origin": "cli",
+  "session": null,
+  "task": null,
+  "type": "AREA_CHANGED"
+}
