@@ -1,0 +1,20 @@
+---
+description: Agent coordination protocol (claims, worktrees, ownership, merge)
+alwaysApply: true
+---
+
+# Agent coordination protocol
+
+Full text: `docs/WORKFLOW.md`. Every agent follows it:
+
+1. Read `AGENTS.md`, then `python3 scripts/workflow.py context <task>` and the docs it lists.
+2. `scripts/claim.sh <task> <session>` (unique session per agent). Dependencies must be done.
+3. `scripts/log.sh <session> <task> START "<message>"`.
+4. Work in `.worktrees/<task>` on the task's branch: `git worktree add .worktrees/<task> -b <branch> main`.
+5. Edit the task's `owns` paths. Overlap flags are warnings; keep shared edits minimal and log a NOTE.
+6. Commit small, clear commits; publish checkpoints with `scripts/publish.sh <task> <session>`.
+7. Update the docs your change affects. If you see SPEC CHANGED, re-read the context and `workflow.py ack`.
+8. Run the checks, log DONE, then `scripts/merge.sh <task> <session>`. If it is refused, fix it or
+   `scripts/release.sh <task> <session> review` and report why.
+
+Never edit `workflow-state` by hand, never force-push, never claim a task another session holds.

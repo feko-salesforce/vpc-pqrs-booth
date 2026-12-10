@@ -1,0 +1,20 @@
+---
+description: <PROJECT> project rules
+alwaysApply: true
+---
+
+# <PROJECT> project rules
+
+- Start from `AGENTS.md`. Specs live in `docs/` (`<CORE>.md` is the most important); the task board is
+  `coordination/TASKS.md`.
+- <Layout in one line: apps/packages and their stacks>. Use `<package manager command>`; <runtime> >= <version>.
+- <Language strictness + module system>; validate boundaries with <schema lib> (API and every external/LLM output).
+- <External providers only through `<path>`>. <Prompts/config conventions, if any.>
+- <All platform-specific code lives in `<path>` only.>
+- <Process boundary rules: who may talk to whom, auth, bind addresses.>
+- Never commit `.env`, `data/`, API keys or real user content. Tests mock <LLM/network>; fixtures hold no real
+  personal data.
+- Commit small and often with clear messages on the task's feature branch (the project's evolution must be
+  reviewable). Push your task branch at meaningful checkpoints; never force-push or merge/push `main` as a worker.
+- Update docs in the same change when behavior changes. Do not implement work owned by another task.
+- Run `<typecheck> && <lint>` before finishing.

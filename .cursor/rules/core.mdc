@@ -1,0 +1,18 @@
+---
+description: <CORE> rules for <the core package and the agents/modules that produce or consume it>
+globs: <path/to/core/**>,<path/to/related/agents/**>
+alwaysApply: false
+---
+
+# <CORE> rules
+
+Read `docs/<CORE>.md` before editing. It is the spec; if you must diverge, change the doc in the same
+commit and log a `NOTE`.
+
+- **<Structural invariant>**: <e.g. "layers, never a monolith"; what the parts are and what is derived>.
+- **<Data integrity invariant>**: <e.g. which inputs may train/feed the core, which must never>.
+- **Constants**: use the constants from `docs/<CORE>.md` section <N>; do not hardcode new numbers elsewhere.
+- **Determinism**: <pure functions, seeded RNG, identical output for identical input; test with fixtures>.
+- **Versioning**: <how changes are versioned, what is pinned, what records the version used>.
+- **Privacy**: <what must be anonymized before storage or before calling an external provider>.
+- **External outputs** are validated with <schema lib>; compute scores in code, not by the model. Mock it in tests.

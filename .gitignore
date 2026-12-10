@@ -1,0 +1,10 @@
+
+# --- agent-workflow kit ---
+# local data and secrets - NEVER commit
+data/
+.env
+.env.*
+!.env.example
+
+# git worktrees used by subagents
+.worktrees/
