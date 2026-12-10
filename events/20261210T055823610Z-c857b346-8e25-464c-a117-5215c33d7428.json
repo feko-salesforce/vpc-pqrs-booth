@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-10T05:58:23.610Z",
+  "details": {},
+  "human": "feko-salesforce",
+  "id": "c857b346-8e25-464c-a117-5215c33d7428",
+  "message": "Skeleton (sfdx + booth), context docs, agent spec + evals, ADRs, repo rules",
+  "origin": "cli",
+  "session": "feko-bootstrap-2353",
+  "task": "bootstrap",
+  "type": "DONE"
+}
