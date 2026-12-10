@@ -30,6 +30,11 @@
         "color": "#64748B",
         "id": "other",
         "label": "Other"
+      },
+      {
+        "color": "#0176D3",
+        "id": "data360",
+        "label": "Data 360"
       }
     ],
     "base": "main",

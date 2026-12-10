@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-10T04:48:22.376Z",
+  "details": {
+    "area": {
+      "color": "#0176D3",
+      "id": "data360",
+      "label": "Data 360"
+    }
+  },
+  "human": "feko-salesforce",
+  "id": "dbf12bdb-e1ed-4a45-a4a7-12cd326a3a75",
+  "message": null,
+  "origin": "cli",
+  "session": null,
+  "task": null,
+  "type": "AREA_CHANGED"
+}
