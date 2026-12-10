@@ -297,7 +297,7 @@
       "file_sha": "ed28f4dcff0fc841",
       "flags": [],
       "id": "bootstrap",
-      "last_event": "CLAIMED",
+      "last_event": "START",
       "merged_sha": null,
       "owner": {
         "human": "feko-salesforce",
@@ -314,7 +314,7 @@
       "started_at": "2026-12-10T05:53:49.844Z",
       "status": "in_progress",
       "title": "Bootstrap context and tooling",
-      "updated_at": "2026-12-10T05:53:49.844Z"
+      "updated_at": "2026-12-10T05:53:50.880Z"
     },
     "d360-unification": {
       "acceptance": [
