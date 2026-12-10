@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-10T05:58:02.907Z",
+  "details": {
+    "changes": {
+      "docs": {
+        "from": [
+          "AGENTS.md",
+          "docs/PLAN.md",
+          "docs/agent/spec.md"
+        ],
+        "to": [
+          "AGENTS.md",
+          "docs/agent/spec.md",
+          "docs/decisions/ADR-0001-real-whatsapp-with-fallback.md"
+        ]
+      }
+    },
+    "revision": 2
+  },
+  "human": "feko-salesforce",
+  "id": "4aef7721-67c6-4292-8024-0c93c143d181",
+  "message": null,
+  "origin": "cli",
+  "session": null,
+  "task": "whatsapp-channel",
+  "type": "EDITED"
+}
