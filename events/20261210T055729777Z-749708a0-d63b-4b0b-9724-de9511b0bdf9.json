@@ -1,0 +1,56 @@
+{
+  "at": "2026-12-10T05:57:29.777Z",
+  "details": {
+    "changes": {
+      "areas": {
+        "from": null,
+        "to": []
+      },
+      "expect": {
+        "from": null,
+        "to": "match"
+      },
+      "label": {
+        "from": null,
+        "to": "Branch names"
+      },
+      "match": {
+        "from": null,
+        "to": "glob"
+      },
+      "message": {
+        "from": null,
+        "to": "One branch per task: feat/<task>, chore/<task> or fix/<task>"
+      },
+      "patterns": {
+        "from": null,
+        "to": [
+          "feat/*",
+          "chore/*",
+          "fix/*"
+        ]
+      },
+      "severity": {
+        "from": null,
+        "to": "warn"
+      },
+      "source": {
+        "from": null,
+        "to": "manual"
+      },
+      "target": {
+        "from": null,
+        "to": "branch"
+      }
+    },
+    "created": true,
+    "rule": "branch-names"
+  },
+  "human": "feko-salesforce",
+  "id": "749708a0-d63b-4b0b-9724-de9511b0bdf9",
+  "message": null,
+  "origin": "cli",
+  "session": null,
+  "task": null,
+  "type": "RULE_CHANGED"
+}

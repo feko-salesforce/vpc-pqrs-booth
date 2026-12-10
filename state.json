@@ -49,7 +49,24 @@
     "merge_policy": "checks",
     "pr_title_template": "{title}",
     "required_checks": [],
-    "rules": [],
+    "rules": [
+      {
+        "areas": [],
+        "expect": "match",
+        "id": "branch-names",
+        "label": "Branch names",
+        "match": "glob",
+        "message": "One branch per task: feat/<task>, chore/<task> or fix/<task>",
+        "patterns": [
+          "feat/*",
+          "chore/*",
+          "fix/*"
+        ],
+        "severity": "warn",
+        "source": "manual",
+        "target": "branch"
+      }
+    ],
     "stale_minutes": 15
   },
   "tasks": {
