@@ -531,13 +531,14 @@
       "description": "See `docs/PLAN.md` \u00a74 (pqrs-data-model).",
       "docs": [
         "AGENTS.md",
-        "docs/PLAN.md",
-        "docs/DATA_MODEL.md"
+        "docs/DATA_MODEL.md",
+        "docs/ARCHITECTURE.md",
+        "docs/PLAN.md"
       ],
       "file_sha": "08a83d109ad3ef92",
       "flags": [],
       "id": "pqrs-data-model",
-      "last_event": null,
+      "last_event": "EDITED",
       "merged_sha": null,
       "owner": null,
       "owns": [
@@ -549,13 +550,13 @@
       ],
       "pr": null,
       "published_sha": null,
-      "revision": 1,
+      "revision": 2,
       "split_from": null,
       "split_into": [],
       "started_at": null,
       "status": "todo",
       "title": "PQRS case model, entities and synthetic personas",
-      "updated_at": "2026-12-10T04:48:11.722Z"
+      "updated_at": "2026-12-10T05:57:57.456Z"
     },
     "rehearsal": {
       "acceptance": [
