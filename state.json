@@ -137,32 +137,33 @@
       "description": "See `docs/PLAN.md` \u00a74 (agent-pqrs).",
       "docs": [
         "AGENTS.md",
-        "docs/PLAN.md",
         "docs/agent/spec.md",
-        "docs/agent/guardrails.md"
+        "docs/agent/guardrails.md",
+        "docs/DATA_MODEL.md",
+        "docs/ARCHITECTURE.md"
       ],
       "file_sha": "141b461452b56dba",
       "flags": [],
       "id": "agent-pqrs",
-      "last_event": null,
+      "last_event": "EDITED",
       "merged_sha": null,
       "owner": null,
       "owns": [
         "force-app/main/default/genAi*/**",
         "force-app/main/default/bots/**",
-        "force-app/main/default/flows/**",
+        "force-app/main/default/flows/VPC_Agente*",
         "force-app/main/default/classes/**",
         "docs/agent/**"
       ],
       "pr": null,
       "published_sha": null,
-      "revision": 1,
+      "revision": 2,
       "split_from": null,
       "split_into": [],
       "started_at": null,
       "status": "todo",
       "title": "Agente PQRS (Agentforce Service Agent)",
-      "updated_at": "2026-12-10T04:48:11.722Z"
+      "updated_at": "2026-12-10T05:57:56.671Z"
     },
     "booth-act1": {
       "acceptance": [

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-10T05:57:56.671Z",
+  "details": {
+    "changes": {
+      "docs": {
+        "from": [
+          "AGENTS.md",
+          "docs/PLAN.md",
+          "docs/agent/spec.md",
+          "docs/agent/guardrails.md"
+        ],
+        "to": [
+          "AGENTS.md",
+          "docs/agent/spec.md",
+          "docs/agent/guardrails.md",
+          "docs/DATA_MODEL.md",
+          "docs/ARCHITECTURE.md"
+        ]
+      },
+      "owns": {
+        "from": [
+          "force-app/main/default/genAi*/**",
+          "force-app/main/default/bots/**",
+          "force-app/main/default/flows/**",
+          "force-app/main/default/classes/**",
+          "docs/agent/**"
+        ],
+        "to": [
+          "force-app/main/default/genAi*/**",
+          "force-app/main/default/bots/**",
+          "force-app/main/default/flows/VPC_Agente*",
+          "force-app/main/default/classes/**",
+          "docs/agent/**"
+        ]
+      }
+    },
+    "revision": 2
+  },
+  "human": "feko-salesforce",
+  "id": "62159923-fd0f-4e7f-958f-0258499f5f1f",
+  "message": null,
+  "origin": "cli",
+  "session": null,
+  "task": "agent-pqrs",
+  "type": "EDITED"
+}
