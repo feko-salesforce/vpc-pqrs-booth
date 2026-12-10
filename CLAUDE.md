@@ -2,6 +2,10 @@
 
 Read `AGENTS.md` first, then `docs/WORKFLOW.md`, then your task: `python3 scripts/workflow.py context <task>`.
 
+Project specifics: booth app checks are `cd booth && npm run check`; Salesforce metadata is deployed only
+through `python3 scripts/workflow.py sf ...`; the core spec is `docs/agent/spec.md`; synthetic data only.
+
+
 - Use a unique session ID per agent window (for example `felipe-auth-a1`) and your own `.worktrees/<task>`.
 - See the board with `python3 scripts/workflow.py board`; pick ready work with `workflow.py ready`.
 - Asked for work that is not on the board ("implement X")? Add it first with `workflow.py task add <id> ... --assignee "$(git config workflow.human)"`,

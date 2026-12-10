@@ -1,10 +1,22 @@
 
 # --- agent-workflow kit ---
-# local data and secrets - NEVER commit
-data/
+# local data and secrets - NEVER commit (synthetic demo data is committed)
+data/*
+!data/synthetic/
 .env
 .env.*
 !.env.example
 
 # git worktrees used by subagents
 .worktrees/
+
+# node and build output
+node_modules/
+dist/
+
+# Salesforce CLI
+.sf/
+.sfdx/
+
+# OS
+.DS_Store

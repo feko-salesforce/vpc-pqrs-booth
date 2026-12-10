@@ -1,20 +1,19 @@
 ---
-description: <PROJECT> project rules
+description: VPC PQRS booth project rules
 alwaysApply: true
 ---
 
-# <PROJECT> project rules
+# VPC PQRS booth project rules
 
-- Start from `AGENTS.md`. Specs live in `docs/` (`<CORE>.md` is the most important); the task board is
-  `coordination/TASKS.md`.
-- <Layout in one line: apps/packages and their stacks>. Use `<package manager command>`; <runtime> >= <version>.
-- <Language strictness + module system>; validate boundaries with <schema lib> (API and every external/LLM output).
-- <External providers only through `<path>`>. <Prompts/config conventions, if any.>
-- <All platform-specific code lives in `<path>` only.>
-- <Process boundary rules: who may talk to whom, auth, bind addresses.>
-- Never commit `.env`, `data/`, API keys or real user content. Tests mock <LLM/network>; fixtures hold no real
-  personal data.
-- Commit small and often with clear messages on the task's feature branch (the project's evolution must be
-  reviewable). Push your task branch at meaningful checkpoints; never force-push or merge/push `main` as a worker.
+- Start from `AGENTS.md`. The most important spec is `docs/agent/spec.md`; the board is `coordination/TASKS.md`
+  plus `python3 scripts/workflow.py board`.
+- Layout: `force-app/` Salesforce metadata (sf CLI 2.x, API 66.0); `booth/` Vite + React + TypeScript app.
+  Use `npm` in `booth/`; Node 24.x.
+- TypeScript strict, ES modules; validate Agent API and org responses with `zod`.
+- Org and Agent API calls only from `booth/server/`; credentials only from `.env`, never in the bundle.
+- The booth runs offline: no runtime CDN, bundle fonts and images.
+- Metadata API names use the `VPC_` prefix; deploy only through `workflow.py sf`, with an explicit scope.
+- Never commit `.env`, secrets, real citizen data or customer documents. Personas are synthetic. Tests mock the network.
+- Commit small and often (`type(scope): summary`) on the task's branch; never force-push or push `main` as a worker.
 - Update docs in the same change when behavior changes. Do not implement work owned by another task.
-- Run `<typecheck> && <lint>` before finishing.
+- Run `cd booth && npm run check` before finishing booth work.

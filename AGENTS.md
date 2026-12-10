@@ -2,49 +2,62 @@
 
 Entry point for every AI agent (and human) working in this repo. Read this first.
 
-**<PROJECT>**: <two or three sentences: what it is, who it is for, the core mechanism, the main modes.>
+**VPC PQRS booth**: a ~5 minute booth demo for the Vicepresidencia de Colombia that tells one story, from
+"¿Qué es Salesforce?" to a real PQRS handled end to end: Data 360 unifies the citizen across entities, an
+Agentforce agent takes the PQRS on real WhatsApp (text and voice), entities coordinate in Slack, and the citizen
+gets the answer on the same channel. Two deliverables: Salesforce metadata (`force-app/`) and the booth web app
+(`booth/`).
 
 ## Read order
 
 1. This file.
-2. `coordination/TASKS.md` and your task file `coordination/tasks/<id>.md` (acceptance criteria, `owns`, docs).
+2. `coordination/TASKS.md` and `python3 scripts/workflow.py context <task>` (acceptance criteria, `owns`, docs).
 3. The docs your task lists. Defaults for everyone:
-   - [`docs/PRODUCT.md`](docs/PRODUCT.md): features, glossary, modes
+   - [`docs/PRODUCT.md`](docs/PRODUCT.md): story, run of show, golden path, glossary pointer
    - [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md): components, data flow, file ownership map
-   - [`docs/<CORE>.md`](docs/<CORE>.md): **<the core spec>, most important doc**
-   - [`docs/DATA_MODEL.md`](docs/DATA_MODEL.md), <other specs>
+   - [`docs/agent/spec.md`](docs/agent/spec.md): **the Agente PQRS spec, most important doc**
+   - [`docs/DATA_MODEL.md`](docs/DATA_MODEL.md): PQRS case, entities, Data 360 model, synthetic personas
    - [`docs/decisions/`](docs/decisions/): ADRs. [`docs/ROADMAP.md`](docs/ROADMAP.md): future ideas (not in scope)
    - [`docs/PLAN.md`](docs/PLAN.md): the original full plan
 
 ## Repo layout
 
 ```
-<app or package>      <one line>
-<app or package>      <one line>
-docs/                 context docs + ADRs
-coordination/         delivery graph and optional task seed files
-scripts/              claim.sh release.sh log.sh set-status.sh
-data/                 runtime data (git-ignored; NEVER commit)
+force-app/            Salesforce metadata (sfdx project, API 66.0); org is a target, git is the truth
+booth/                booth web app: Vite + React + TypeScript (+ GSAP from booth-app-shell)
+data/synthetic/       synthetic personas and entity source files (committed; never real data)
+config/ manifest/     scratch def placeholder, deploy manifests per task
+docs/                 context docs, agent spec, ADRs, delivery records
+coordination/         delivery graph and task seed files
+scripts/              workflow.py, claim/release/log/set-status/publish/merge
+data/* (other)        local runtime data (git-ignored; NEVER commit)
 ```
 
 ## Commands
 
 ```bash
-<install command>     # <runtime + version>; the package manager is NOT global: use <exact command>
-<typecheck command>
-<lint command>
-<format check command>
-<test command>
+# Node 24.x, npm 11 (no other package manager). Salesforce CLI `sf` 2.x.
+cd booth && npm ci          # install
+npm run typecheck           # tsc -b
+npm run lint                # oxlint
+npm run format:check        # prettier
+npm test                    # vitest
+npm run check               # all of the above (required check)
+npm run build               # offline production build in booth/dist
+python3 scripts/workflow.py sf validate --help   # metadata: validate/deploy/retrieve only through the kit
 ```
 
 ## Coding conventions
 
-- <Language/strictness/module system, naming of packages>.
-- Validate every boundary (<API requests/responses, external data, every LLM output>) with <schema lib>.
-- <Where external providers/SDKs may be imported from, and nowhere else.>
-- <Where platform-specific code lives, and nowhere else.>
-- Tests mock <the LLM / network>; no network in tests. Fixtures contain no real personal data.
-- Never commit `.env`, `data/`, API keys, or real user content.
+- Booth app: TypeScript strict, ES modules, React function components. Each act lives in
+  `booth/src/acts/<act>/`; shared story data, persona and brand tokens in `booth/src/shared/` (owned by
+  booth-app-shell).
+- Validate every boundary (Agent API responses, org reads) with `zod` before rendering.
+- Org and Agent API calls only from `booth/server/` (local proxy, reads `.env`); never ship credentials in the bundle.
+- Metadata: custom API names use the `VPC_` prefix (OQ-02); Spanish (es-CO) labels, English API names where possible.
+- Tests mock the network and the agent; no network in tests. Fixtures and personas are synthetic.
+- The booth must run offline (event wifi, R-03): no runtime CDN, fonts and images bundled.
+- Never commit `.env`, API keys, real citizen data or customer source documents.
 - Keep docs in sync: if behavior changes, update the doc in the same branch.
 
 ## Git workflow
@@ -72,7 +85,7 @@ The board lives on the `workflow-state` branch (local or shared; see `docs/WORKF
 3. **Log START**: `scripts/log.sh <session> <task> START "<message>"`.
 4. **Work in a worktree**: `git worktree add .worktrees/<task> -b <branch> main`.
 5. **Stay in your `owns` paths.** Overlap with another active task is flagged, not refused: keep shared
-   edits minimal and log a `NOTE`. <Shared contracts/schema> belong to `<owner task>`.
+   edits minimal and log a `NOTE`. Case/object metadata and `data/synthetic/` belong to `pqrs-data-model`; agent metadata to `agent-pqrs`; `booth/src/shared/` to `booth-app-shell`.
 6. **Commit small, publish checkpoints**: `scripts/publish.sh <task> <session>`.
 7. **Update the docs** your change affects. Run `workflow.py check <task> <session>` before each commit and
    before publishing. If it (or any command) prints SPEC CHANGED, SPEC FILE DIFFERS or UNDERSPECIFIED,
@@ -93,8 +106,12 @@ merge. Updates tasks as the plan changes instead of letting them drift.
 
 ## Safety reminder
 
-<Anything about real accounts, terms of service, costs, privacy, irreversible actions, and what agents must
-never do without the owner's consent.>
+- Synthetic data only. No real cédulas, phone numbers or names of real citizens, ever, including on the demo phone.
+- Real WhatsApp number and Meta account belong to the team (OQ-09): never message numbers outside the demo
+  allowlist, never send marketing templates.
+- Real entity names and public-sector references appear only once cleared (OQ-06, OQ-08).
+- Do not change org-wide settings, licenses or users without the owner's consent; log it in
+  `docs/delivery/org-inventory.md`.
 
 ## POC rules (Salesforce)
 

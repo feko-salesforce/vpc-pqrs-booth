@@ -7,9 +7,9 @@ no agent has to read them all. Keep them true: behavior changes update the doc i
 | ---------------------- | ------------------------------------------------------------------------------------------ |
 | `PRODUCT.md`           | What the product does, for whom, features, modes, glossary of every domain term            |
 | `ARCHITECTURE.md`      | Components, data flow (mermaid), process boundaries, **file ownership map** per task        |
-| `<CORE>.md`            | The most important spec: formats, formulas, constants (one section of named constants), invariants, versioning. The longest and most precise doc |
+| `agent/spec.md`        | The most important spec: Agente PQRS topics, actions, variables, escalation; `agent/guardrails.md` and `agent/evals/golden/` |
 | `DATA_MODEL.md`        | Tables/collections, fields, enums and their semantics, derived definitions                 |
-| `<OTHER_SPEC>.md`      | One per subsystem that needs a contract (e.g. agent/prompt catalog with schemas, onboarding flow) |
+| `architecture/*.md`    | Data 360 and Slack designs (written by their tasks); `context/` brief, glossary, team; `delivery/` org inventory, deploy log |
 | `ROADMAP.md`           | Ideas explicitly out of scope for now (a fence against scope creep)                        |
 | `PLAN.md`              | Copy of the original plan, for reference                                                   |
 | `decisions/`           | ADRs: why we chose X over Y                                                                |
@@ -17,7 +17,7 @@ no agent has to read them all. Keep them true: behavior changes update the doc i
 Writing guidance:
 
 - Define every domain term once in `PRODUCT.md`, and use it the same way everywhere.
-- Put numbers in one place (`<CORE>.md` constants section) and forbid hardcoding them elsewhere.
+- Put numbers in one place (`DATA_MODEL.md` and the `VPC_Termino_Legal__mdt` metadata) and forbid hardcoding them elsewhere.
 - Prefer tables and exact field names over prose for anything an agent will implement.
 - Mark what must **never** happen (sends without consent, training on the wrong data, dropping a guard)
   as explicit invariants; agents follow invariants better than intentions.

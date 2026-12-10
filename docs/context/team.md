@@ -18,7 +18,7 @@ Internal people by name; customer and partner people **by role**.
 
 | Role | Responsibility |
 | --- | --- |
-| Sponsor | |
+| Sponsor (Vicepresidencia) | Approves content and success criteria (OQ-03) |
 
 ## Channels
 
