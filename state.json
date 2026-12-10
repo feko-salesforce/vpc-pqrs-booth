@@ -1,0 +1,705 @@
+{
+  "settings": {
+    "areas": [
+      {
+        "color": "#8B5CF6",
+        "id": "agentforce",
+        "label": "Agentforce"
+      },
+      {
+        "color": "#0EA5E9",
+        "id": "web",
+        "label": "Web experience"
+      },
+      {
+        "color": "#DB2777",
+        "id": "heroku",
+        "label": "Heroku"
+      },
+      {
+        "color": "#F59E0B",
+        "id": "experience-cloud",
+        "label": "Experience Cloud"
+      },
+      {
+        "color": "#10B981",
+        "id": "platform",
+        "label": "Salesforce platform"
+      },
+      {
+        "color": "#64748B",
+        "id": "other",
+        "label": "Other"
+      }
+    ],
+    "base": "main",
+    "branch_template": "feat/{id}",
+    "check_command": null,
+    "merge_method": "merge",
+    "merge_policy": "checks",
+    "pr_title_template": "{title}",
+    "required_checks": [],
+    "rules": [],
+    "stale_minutes": 15
+  },
+  "tasks": {
+    "agent-pqrs": {
+      "acceptance": [
+        "Topics Identificaci\u00f3n, Radicar PQRS, Consultar estado, Resolver o escalar, as in `docs/PLAN.md` \u00a73",
+        "Golden path in `docs/agent/evals/golden/` passes 10/10 in Agentforce Testing Center",
+        "Guardrails in `docs/agent/guardrails.md` enforced (no invented radicado, confirm before creating)",
+        "Multi-entity case sets `VPC_Entidades_Participantes__c` (triggers Slack)"
+      ],
+      "acked_revision": 0,
+      "approved_sha": null,
+      "area": "agentforce",
+      "assignee": null,
+      "branch": "feat/agent-pqrs",
+      "changed_fields": [],
+      "created_at": "2026-12-10T04:48:11.722Z",
+      "depends_on": [
+        "pqrs-data-model",
+        "d360-unification"
+      ],
+      "description": "See `docs/PLAN.md` \u00a74 (agent-pqrs).",
+      "docs": [
+        "AGENTS.md",
+        "docs/PLAN.md",
+        "docs/agent/spec.md",
+        "docs/agent/guardrails.md"
+      ],
+      "file_sha": "141b461452b56dba",
+      "flags": [],
+      "id": "agent-pqrs",
+      "last_event": null,
+      "merged_sha": null,
+      "owner": null,
+      "owns": [
+        "force-app/main/default/genAi*/**",
+        "force-app/main/default/bots/**",
+        "force-app/main/default/flows/**",
+        "force-app/main/default/classes/**",
+        "docs/agent/**"
+      ],
+      "pr": null,
+      "published_sha": null,
+      "revision": 1,
+      "split_from": null,
+      "split_into": [],
+      "started_at": null,
+      "status": "todo",
+      "title": "Agente PQRS (Agentforce Service Agent)",
+      "updated_at": "2026-12-10T04:48:11.722Z"
+    },
+    "booth-act1": {
+      "acceptance": [
+        "~45 s animated sequence in Spanish: company, platform layers, public-sector references (US, Brazil)",
+        "Only references cleared under OQ-08",
+        "Advances by presenter or auto-plays in attract mode"
+      ],
+      "acked_revision": 0,
+      "approved_sha": null,
+      "area": "web",
+      "assignee": null,
+      "branch": "feat/booth-act1",
+      "changed_fields": [],
+      "created_at": "2026-12-10T04:48:11.722Z",
+      "depends_on": [
+        "booth-app-shell"
+      ],
+      "description": "See `docs/PLAN.md` \u00a74 (booth-act1).",
+      "docs": [
+        "AGENTS.md",
+        "docs/PLAN.md",
+        "docs/context/project-brief.md"
+      ],
+      "file_sha": "af32e1c097f8d95c",
+      "flags": [],
+      "id": "booth-act1",
+      "last_event": null,
+      "merged_sha": null,
+      "owner": null,
+      "owns": [
+        "booth/src/acts/act1/**"
+      ],
+      "pr": null,
+      "published_sha": null,
+      "revision": 1,
+      "split_from": null,
+      "split_into": [],
+      "started_at": null,
+      "status": "todo",
+      "title": "Act 1: \u00bfQu\u00e9 es Salesforce?",
+      "updated_at": "2026-12-10T04:48:11.722Z"
+    },
+    "booth-act2": {
+      "acceptance": [
+        "~60 s interactive sequence: 3 entity records for Mar\u00eda Fernanda \u2192 harmonized model \u2192 identity resolution \u2192 unified profile",
+        "Data matches the synthetic sources and the real Unified Individual in the org",
+        "Explains Data 360 in more depth than Act 1 (DMOs, identity resolution, zero copy) in plain Spanish"
+      ],
+      "acked_revision": 0,
+      "approved_sha": null,
+      "area": "web",
+      "assignee": null,
+      "branch": "feat/booth-act2",
+      "changed_fields": [],
+      "created_at": "2026-12-10T04:48:11.722Z",
+      "depends_on": [
+        "booth-app-shell",
+        "d360-unification"
+      ],
+      "description": "See `docs/PLAN.md` \u00a74 (booth-act2).",
+      "docs": [
+        "AGENTS.md",
+        "docs/PLAN.md",
+        "docs/architecture/data360.md"
+      ],
+      "file_sha": "a90062379a33c760",
+      "flags": [],
+      "id": "booth-act2",
+      "last_event": null,
+      "merged_sha": null,
+      "owner": null,
+      "owns": [
+        "booth/src/acts/act2/**"
+      ],
+      "pr": null,
+      "published_sha": null,
+      "revision": 1,
+      "split_from": null,
+      "split_into": [],
+      "started_at": null,
+      "status": "todo",
+      "title": "Act 2: Fundaci\u00f3n Data 360",
+      "updated_at": "2026-12-10T04:48:11.722Z"
+    },
+    "booth-act3-live": {
+      "acceptance": [
+        "Side panel next to the phone mirror shows, live: citizen identified, unified profile, classification, routing, Slack coordination, answer",
+        "Reads the case and agent progress from the org (read-only); degrades to a scripted timeline if offline",
+        "Matches the golden path in `docs/PLAN.md` \u00a73"
+      ],
+      "acked_revision": 0,
+      "approved_sha": null,
+      "area": "web",
+      "assignee": null,
+      "branch": "feat/booth-act3-live",
+      "changed_fields": [],
+      "created_at": "2026-12-10T04:48:11.722Z",
+      "depends_on": [
+        "booth-app-shell",
+        "agent-pqrs"
+      ],
+      "description": "See `docs/PLAN.md` \u00a74 (booth-act3-live).",
+      "docs": [
+        "AGENTS.md",
+        "docs/PLAN.md",
+        "docs/agent/spec.md"
+      ],
+      "file_sha": "82122d27597bad98",
+      "flags": [],
+      "id": "booth-act3-live",
+      "last_event": null,
+      "merged_sha": null,
+      "owner": null,
+      "owns": [
+        "booth/src/acts/act3/**"
+      ],
+      "pr": null,
+      "published_sha": null,
+      "revision": 1,
+      "split_from": null,
+      "split_into": [],
+      "started_at": null,
+      "status": "todo",
+      "title": "Act 3: behind-the-scenes live view",
+      "updated_at": "2026-12-10T04:48:11.722Z"
+    },
+    "booth-app-shell": {
+      "acceptance": [
+        "Vite + React + TypeScript + GSAP app in `booth/`, `npm run check` passes",
+        "Act navigation (keyboard/clicker), presenter controls, attract loop when idle",
+        "Salesforce brand tokens and the synthetic persona as shared story data",
+        "Runs fully offline from a local build"
+      ],
+      "acked_revision": 0,
+      "approved_sha": null,
+      "area": "web",
+      "assignee": null,
+      "branch": "feat/booth-app-shell",
+      "changed_fields": [],
+      "created_at": "2026-12-10T04:48:11.722Z",
+      "depends_on": [
+        "bootstrap"
+      ],
+      "description": "See `docs/PLAN.md` \u00a74 (booth-app-shell).",
+      "docs": [
+        "AGENTS.md",
+        "docs/PLAN.md",
+        "docs/ARCHITECTURE.md"
+      ],
+      "file_sha": "4bbc1c64da08d2d8",
+      "flags": [],
+      "id": "booth-app-shell",
+      "last_event": null,
+      "merged_sha": null,
+      "owner": null,
+      "owns": [
+        "booth/package.json",
+        "booth/src/shared/**",
+        "booth/src/app/**",
+        "booth/index.html",
+        "booth/vite.config.*"
+      ],
+      "pr": null,
+      "published_sha": null,
+      "revision": 1,
+      "split_from": null,
+      "split_into": [],
+      "started_at": null,
+      "status": "todo",
+      "title": "Booth web app shell",
+      "updated_at": "2026-12-10T04:48:11.722Z"
+    },
+    "bootstrap": {
+      "acceptance": [
+        "`npm ci && npm run check` pass in `booth/` on the empty skeleton; `sf project deploy validate` dry-run ready",
+        "`.env`, `node_modules/`, `.worktrees/` are git-ignored",
+        "All docs listed above exist and are consistent with `docs/PLAN.md`",
+        "`python3 scripts/workflow.py board` lists every later task with title, area, branch, depends_on,",
+        "The exact package manager command and runtime version are pinned in `AGENTS.md`",
+        "No feature code"
+      ],
+      "acked_revision": 0,
+      "approved_sha": null,
+      "area": "other",
+      "assignee": null,
+      "branch": "chore/bootstrap",
+      "changed_fields": [],
+      "created_at": "2026-12-10T04:48:11.722Z",
+      "depends_on": [],
+      "description": "Set up the repo so every later task starts from clear context. No feature code.",
+      "docs": [
+        "docs/PLAN.md",
+        "docs/context/project-brief.md"
+      ],
+      "file_sha": "ed28f4dcff0fc841",
+      "flags": [],
+      "id": "bootstrap",
+      "last_event": null,
+      "merged_sha": null,
+      "owner": null,
+      "owns": [
+        "*"
+      ],
+      "pr": null,
+      "published_sha": null,
+      "revision": 1,
+      "split_from": null,
+      "split_into": [],
+      "started_at": null,
+      "status": "todo",
+      "title": "Bootstrap context and tooling",
+      "updated_at": "2026-12-10T04:48:11.722Z"
+    },
+    "d360-unification": {
+      "acceptance": [
+        "3 data streams ingested from `data/synthetic/`, mapped to Individual, Contact Point and Party Identification DMOs",
+        "Identity Resolution ruleset unifies the golden-path citizen from 3 differing records into 1 Unified Individual",
+        "Unified profile readable by Flow/agent action in under 3 s (A-02)",
+        "Screenshots/IDs of the before/after recorded for booth-act2"
+      ],
+      "acked_revision": 0,
+      "approved_sha": null,
+      "area": null,
+      "assignee": null,
+      "branch": "feat/d360-unification",
+      "changed_fields": [],
+      "created_at": "2026-12-10T04:48:11.722Z",
+      "depends_on": [
+        "pqrs-data-model"
+      ],
+      "description": "See `docs/PLAN.md` \u00a74 (d360-unification).",
+      "docs": [
+        "AGENTS.md",
+        "docs/PLAN.md",
+        "docs/architecture/data360.md"
+      ],
+      "file_sha": "e54e4eb24f88771a",
+      "flags": [],
+      "id": "d360-unification",
+      "last_event": null,
+      "merged_sha": null,
+      "owner": null,
+      "owns": [
+        "force-app/main/default/dataStream*/**",
+        "force-app/main/default/mktDataModel*/**",
+        "docs/architecture/data360.md"
+      ],
+      "pr": null,
+      "published_sha": null,
+      "revision": 1,
+      "split_from": null,
+      "split_into": [],
+      "started_at": null,
+      "status": "todo",
+      "title": "Data 360 entity streams and identity resolution",
+      "updated_at": "2026-12-10T04:48:11.722Z"
+    },
+    "demo-reset": {
+      "acceptance": [
+        "One command resets the golden-path cases, Slack channel and messaging session in under 60 s",
+        "Idempotent; never deletes non-demo data",
+        "Documented in `docs/delivery/demo-reset.md`"
+      ],
+      "acked_revision": 0,
+      "approved_sha": null,
+      "area": "platform",
+      "assignee": null,
+      "branch": "feat/demo-reset",
+      "changed_fields": [],
+      "created_at": "2026-12-10T04:48:11.722Z",
+      "depends_on": [
+        "pqrs-data-model",
+        "slack-interop"
+      ],
+      "description": "See `docs/PLAN.md` \u00a74 (demo-reset).",
+      "docs": [
+        "AGENTS.md",
+        "docs/PLAN.md"
+      ],
+      "file_sha": "a407e03df0a7fb86",
+      "flags": [],
+      "id": "demo-reset",
+      "last_event": null,
+      "merged_sha": null,
+      "owner": null,
+      "owns": [
+        "scripts/demo-reset/**",
+        "docs/delivery/demo-reset.md"
+      ],
+      "pr": null,
+      "published_sha": null,
+      "revision": 1,
+      "split_from": null,
+      "split_into": [],
+      "started_at": null,
+      "status": "todo",
+      "title": "Demo reset between booth loops",
+      "updated_at": "2026-12-10T04:48:11.722Z"
+    },
+    "org-setup": {
+      "acceptance": [
+        "New org provisioned with Service Cloud, Agentforce, Data 360, Messaging for WhatsApp and Slack integration enabled",
+        "`sf` alias recorded in `docs/delivery/org-inventory.md`; `sfdx-project.json` points to `force-app`",
+        "Spanish (Colombia) locale, COP currency, Bogot\u00e1 time zone",
+        "OQ-01 and OQ-02 closed in `docs/decisions/open-questions.md`"
+      ],
+      "acked_revision": 0,
+      "approved_sha": null,
+      "area": "platform",
+      "assignee": null,
+      "branch": "feat/org-setup",
+      "changed_fields": [],
+      "created_at": "2026-12-10T04:48:11.722Z",
+      "depends_on": [
+        "bootstrap"
+      ],
+      "description": "See `docs/PLAN.md` \u00a74 (org-setup).",
+      "docs": [
+        "AGENTS.md",
+        "docs/PLAN.md",
+        "docs/delivery/org-inventory.md"
+      ],
+      "file_sha": "01b8c1065a7e4649",
+      "flags": [],
+      "id": "org-setup",
+      "last_event": null,
+      "merged_sha": null,
+      "owner": null,
+      "owns": [
+        "sfdx-project.json",
+        "config/**",
+        "docs/delivery/org-inventory.md",
+        "manifest/org-setup/**"
+      ],
+      "pr": null,
+      "published_sha": null,
+      "revision": 1,
+      "split_from": null,
+      "split_into": [],
+      "started_at": null,
+      "status": "todo",
+      "title": "Provision and configure the demo org",
+      "updated_at": "2026-12-10T04:48:11.722Z"
+    },
+    "pqrs-data-model": {
+      "acceptance": [
+        "Case record type PQRS with the `VPC_` fields in `docs/PLAN.md` \u00a73, deployed with `workflow.py sf deploy`",
+        "3 entity Accounts and one Omni-Channel queue per entity",
+        "Synthetic personas (golden-path citizen Mar\u00eda Fernanda Rojas plus 5 extras) and 3 entity source CSVs in `data/synthetic/`, no real data",
+        "Legal deadline calculated per type"
+      ],
+      "acked_revision": 0,
+      "approved_sha": null,
+      "area": "platform",
+      "assignee": null,
+      "branch": "feat/pqrs-data-model",
+      "changed_fields": [],
+      "created_at": "2026-12-10T04:48:11.722Z",
+      "depends_on": [
+        "org-setup"
+      ],
+      "description": "See `docs/PLAN.md` \u00a74 (pqrs-data-model).",
+      "docs": [
+        "AGENTS.md",
+        "docs/PLAN.md",
+        "docs/DATA_MODEL.md"
+      ],
+      "file_sha": "08a83d109ad3ef92",
+      "flags": [],
+      "id": "pqrs-data-model",
+      "last_event": null,
+      "merged_sha": null,
+      "owner": null,
+      "owns": [
+        "force-app/main/default/objects/**",
+        "force-app/main/default/queues/**",
+        "force-app/main/default/layouts/**",
+        "data/synthetic/**",
+        "docs/DATA_MODEL.md"
+      ],
+      "pr": null,
+      "published_sha": null,
+      "revision": 1,
+      "split_from": null,
+      "split_into": [],
+      "started_at": null,
+      "status": "todo",
+      "title": "PQRS case model, entities and synthetic personas",
+      "updated_at": "2026-12-10T04:48:11.722Z"
+    },
+    "rehearsal": {
+      "acceptance": [
+        "Run of show (5 min) with presenter script in Spanish",
+        "3 consecutive clean end-to-end runs on booth hardware",
+        "Recorded backup video of the full loop",
+        "Fallback switch tested"
+      ],
+      "acked_revision": 0,
+      "approved_sha": null,
+      "area": "other",
+      "assignee": null,
+      "branch": "chore/rehearsal",
+      "changed_fields": [],
+      "created_at": "2026-12-10T04:48:11.722Z",
+      "depends_on": [
+        "whatsapp-channel",
+        "whatsapp-fallback",
+        "booth-act1",
+        "booth-act2",
+        "booth-act3-live",
+        "demo-reset"
+      ],
+      "description": "See `docs/PLAN.md` \u00a74 (rehearsal).",
+      "docs": [
+        "AGENTS.md",
+        "docs/PLAN.md",
+        "docs/delivery/run-of-show.md"
+      ],
+      "file_sha": "6bf8a78ae8a57bb3",
+      "flags": [],
+      "id": "rehearsal",
+      "last_event": null,
+      "merged_sha": null,
+      "owner": null,
+      "owns": [
+        "docs/delivery/run-of-show.md",
+        "docs/delivery/backup/**"
+      ],
+      "pr": null,
+      "published_sha": null,
+      "revision": 1,
+      "split_from": null,
+      "split_into": [],
+      "started_at": null,
+      "status": "todo",
+      "title": "Rehearsal, run of show and backup",
+      "updated_at": "2026-12-10T04:48:11.722Z"
+    },
+    "slack-interop": {
+      "acceptance": [
+        "Assignment and follow-up visible in the channel; status updates sync to the Case",
+        "Joint answer drafted in Slack writes `VPC_Respuesta__c` and moves the case to Respondida",
+        "OQ-04 closed"
+      ],
+      "acked_revision": 0,
+      "approved_sha": null,
+      "area": null,
+      "assignee": null,
+      "branch": "feat/slack-interop",
+      "changed_fields": [],
+      "created_at": "2026-12-10T04:48:11.722Z",
+      "depends_on": [
+        "pqrs-data-model"
+      ],
+      "description": "See `docs/PLAN.md` \u00a74 (slack-interop).",
+      "docs": [
+        "AGENTS.md",
+        "docs/PLAN.md",
+        "docs/architecture/slack.md"
+      ],
+      "file_sha": "961797a5dcc0f854",
+      "flags": [],
+      "id": "slack-interop",
+      "last_event": null,
+      "merged_sha": null,
+      "owner": null,
+      "owns": [
+        "force-app/main/default/flows/VPC_Slack*/**",
+        "docs/architecture/slack.md"
+      ],
+      "pr": null,
+      "published_sha": null,
+      "revision": 1,
+      "split_from": null,
+      "split_into": [],
+      "started_at": null,
+      "status": "todo",
+      "title": "Inter-entity coordination in Slack",
+      "updated_at": "2026-12-10T04:48:11.722Z"
+    },
+    "whatsapp-channel": {
+      "acceptance": [
+        "Enhanced WhatsApp channel routes inbound messages to Agente PQRS",
+        "Voice notes reach the agent as text and get answered (A-01, OQ-05)",
+        "Case answer from Salesforce is delivered to the citizen on WhatsApp (template or session message)",
+        "Golden path runs end to end on the demo phone"
+      ],
+      "acked_revision": 0,
+      "approved_sha": null,
+      "area": "agentforce",
+      "assignee": null,
+      "branch": "feat/whatsapp-channel",
+      "changed_fields": [],
+      "created_at": "2026-12-10T04:48:11.722Z",
+      "depends_on": [
+        "whatsapp-onboarding",
+        "agent-pqrs"
+      ],
+      "description": "See `docs/PLAN.md` \u00a74 (whatsapp-channel).",
+      "docs": [
+        "AGENTS.md",
+        "docs/PLAN.md",
+        "docs/agent/spec.md"
+      ],
+      "file_sha": "b343f7c5dd93d941",
+      "flags": [],
+      "id": "whatsapp-channel",
+      "last_event": null,
+      "merged_sha": null,
+      "owner": null,
+      "owns": [
+        "force-app/main/default/messagingChannels/**",
+        "force-app/main/default/embeddedServiceConfig/**",
+        "docs/delivery/whatsapp-channel.md"
+      ],
+      "pr": null,
+      "published_sha": null,
+      "revision": 1,
+      "split_from": null,
+      "split_into": [],
+      "started_at": null,
+      "status": "todo",
+      "title": "Agente PQRS on the real WhatsApp number",
+      "updated_at": "2026-12-10T04:48:11.722Z"
+    },
+    "whatsapp-fallback": {
+      "acceptance": [
+        "WhatsApp-style phone UI in the booth app talks to the same Agente PQRS via the Agent API",
+        "Text and voice input (browser speech-to-text) supported",
+        "Credentials only from `.env`, never in the bundle",
+        "Switchable from the presenter controls in one keystroke"
+      ],
+      "acked_revision": 0,
+      "approved_sha": null,
+      "area": "web",
+      "assignee": null,
+      "branch": "feat/whatsapp-fallback",
+      "changed_fields": [],
+      "created_at": "2026-12-10T04:48:11.722Z",
+      "depends_on": [
+        "agent-pqrs",
+        "booth-app-shell"
+      ],
+      "description": "See `docs/PLAN.md` \u00a74 (whatsapp-fallback).",
+      "docs": [
+        "AGENTS.md",
+        "docs/PLAN.md",
+        "docs/ARCHITECTURE.md"
+      ],
+      "file_sha": "c3129e28a1ff6bea",
+      "flags": [],
+      "id": "whatsapp-fallback",
+      "last_event": null,
+      "merged_sha": null,
+      "owner": null,
+      "owns": [
+        "booth/src/acts/fallback/**",
+        "booth/server/**"
+      ],
+      "pr": null,
+      "published_sha": null,
+      "revision": 1,
+      "split_from": null,
+      "split_into": [],
+      "started_at": null,
+      "status": "todo",
+      "title": "Simulated WhatsApp UI on the Agent API",
+      "updated_at": "2026-12-10T04:48:11.722Z"
+    },
+    "whatsapp-onboarding": {
+      "acceptance": [
+        "Meta Business account verified, WhatsApp Business account and number registered, display name approved",
+        "Status and dates logged in `docs/delivery/whatsapp-onboarding.md`",
+        "OQ-09 closed; R-01 updated with the real status"
+      ],
+      "acked_revision": 0,
+      "approved_sha": null,
+      "area": "agentforce",
+      "assignee": null,
+      "branch": "feat/whatsapp-onboarding",
+      "changed_fields": [],
+      "created_at": "2026-12-10T04:48:11.722Z",
+      "depends_on": [
+        "bootstrap"
+      ],
+      "description": "See `docs/PLAN.md` \u00a74 (whatsapp-onboarding).",
+      "docs": [
+        "AGENTS.md",
+        "docs/PLAN.md",
+        "docs/decisions/risks-assumptions.md"
+      ],
+      "file_sha": "10e0148c88617136",
+      "flags": [],
+      "id": "whatsapp-onboarding",
+      "last_event": null,
+      "merged_sha": null,
+      "owner": null,
+      "owns": [
+        "docs/delivery/whatsapp-onboarding.md"
+      ],
+      "pr": null,
+      "published_sha": null,
+      "revision": 1,
+      "split_from": null,
+      "split_into": [],
+      "started_at": null,
+      "status": "todo",
+      "title": "Meta WhatsApp Business onboarding",
+      "updated_at": "2026-12-10T04:48:11.722Z"
+    }
+  },
+  "version": 2
+}
