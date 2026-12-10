@@ -719,13 +719,14 @@
       "description": "See `docs/PLAN.md` \u00a74 (whatsapp-fallback).",
       "docs": [
         "AGENTS.md",
-        "docs/PLAN.md",
-        "docs/ARCHITECTURE.md"
+        "docs/PRODUCT.md",
+        "docs/ARCHITECTURE.md",
+        "docs/decisions/ADR-0002-offline-booth-app.md"
       ],
       "file_sha": "c3129e28a1ff6bea",
       "flags": [],
       "id": "whatsapp-fallback",
-      "last_event": null,
+      "last_event": "EDITED",
       "merged_sha": null,
       "owner": null,
       "owns": [
@@ -734,13 +735,13 @@
       ],
       "pr": null,
       "published_sha": null,
-      "revision": 1,
+      "revision": 2,
       "split_from": null,
       "split_into": [],
       "started_at": null,
       "status": "todo",
       "title": "Simulated WhatsApp UI on the Agent API",
-      "updated_at": "2026-12-10T04:48:11.722Z"
+      "updated_at": "2026-12-10T05:58:02.138Z"
     },
     "whatsapp-onboarding": {
       "acceptance": [

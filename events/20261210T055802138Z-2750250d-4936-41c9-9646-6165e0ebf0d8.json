@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-10T05:58:02.138Z",
+  "details": {
+    "changes": {
+      "docs": {
+        "from": [
+          "AGENTS.md",
+          "docs/PLAN.md",
+          "docs/ARCHITECTURE.md"
+        ],
+        "to": [
+          "AGENTS.md",
+          "docs/PRODUCT.md",
+          "docs/ARCHITECTURE.md",
+          "docs/decisions/ADR-0002-offline-booth-app.md"
+        ]
+      }
+    },
+    "revision": 2
+  },
+  "human": "feko-salesforce",
+  "id": "2750250d-4936-41c9-9646-6165e0ebf0d8",
+  "message": null,
+  "origin": "cli",
+  "session": null,
+  "task": "whatsapp-fallback",
+  "type": "EDITED"
+}
