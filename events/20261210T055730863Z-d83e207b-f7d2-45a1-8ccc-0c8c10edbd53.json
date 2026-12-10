@@ -1,0 +1,54 @@
+{
+  "at": "2026-12-10T05:57:30.863Z",
+  "details": {
+    "changes": {
+      "areas": {
+        "from": null,
+        "to": []
+      },
+      "expect": {
+        "from": null,
+        "to": "match"
+      },
+      "label": {
+        "from": null,
+        "to": "Conventional Commits"
+      },
+      "match": {
+        "from": null,
+        "to": "regex"
+      },
+      "message": {
+        "from": null,
+        "to": "Commits are type(scope): summary"
+      },
+      "patterns": {
+        "from": null,
+        "to": [
+          "^(feat|fix|docs|chore|test|refactor|perf|build|ci)(\\([a-z0-9-]+\\))?!?: .+"
+        ]
+      },
+      "severity": {
+        "from": null,
+        "to": "warn"
+      },
+      "source": {
+        "from": null,
+        "to": "manual"
+      },
+      "target": {
+        "from": null,
+        "to": "commit"
+      }
+    },
+    "created": true,
+    "rule": "conventional-commits"
+  },
+  "human": "feko-salesforce",
+  "id": "d83e207b-f7d2-45a1-8ccc-0c8c10edbd53",
+  "message": null,
+  "origin": "cli",
+  "session": null,
+  "task": null,
+  "type": "RULE_CHANGED"
+}

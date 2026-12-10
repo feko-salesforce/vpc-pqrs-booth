@@ -65,6 +65,20 @@
         "severity": "warn",
         "source": "manual",
         "target": "branch"
+      },
+      {
+        "areas": [],
+        "expect": "match",
+        "id": "conventional-commits",
+        "label": "Conventional Commits",
+        "match": "regex",
+        "message": "Commits are type(scope): summary",
+        "patterns": [
+          "^(feat|fix|docs|chore|test|refactor|perf|build|ci)(\\([a-z0-9-]+\\))?!?: .+"
+        ],
+        "severity": "warn",
+        "source": "manual",
+        "target": "commit"
       }
     ],
     "stale_minutes": 15
