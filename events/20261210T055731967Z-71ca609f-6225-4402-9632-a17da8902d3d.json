@@ -1,0 +1,57 @@
+{
+  "at": "2026-12-10T05:57:31.967Z",
+  "details": {
+    "changes": {
+      "areas": {
+        "from": null,
+        "to": []
+      },
+      "expect": {
+        "from": null,
+        "to": "no_match"
+      },
+      "label": {
+        "from": null,
+        "to": "No secrets or private data"
+      },
+      "match": {
+        "from": null,
+        "to": "glob"
+      },
+      "message": {
+        "from": null,
+        "to": "Never commit .env, keys or non-synthetic data"
+      },
+      "patterns": {
+        "from": null,
+        "to": [
+          ".env",
+          "**/.env",
+          "**/*.key",
+          "data/private/**"
+        ]
+      },
+      "severity": {
+        "from": null,
+        "to": "block"
+      },
+      "source": {
+        "from": null,
+        "to": "manual"
+      },
+      "target": {
+        "from": null,
+        "to": "paths"
+      }
+    },
+    "created": true,
+    "rule": "no-secrets"
+  },
+  "human": "feko-salesforce",
+  "id": "71ca609f-6225-4402-9632-a17da8902d3d",
+  "message": null,
+  "origin": "cli",
+  "session": null,
+  "task": null,
+  "type": "RULE_CHANGED"
+}

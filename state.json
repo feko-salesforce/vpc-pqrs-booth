@@ -79,6 +79,23 @@
         "severity": "warn",
         "source": "manual",
         "target": "commit"
+      },
+      {
+        "areas": [],
+        "expect": "no_match",
+        "id": "no-secrets",
+        "label": "No secrets or private data",
+        "match": "glob",
+        "message": "Never commit .env, keys or non-synthetic data",
+        "patterns": [
+          ".env",
+          "**/.env",
+          "**/*.key",
+          "data/private/**"
+        ],
+        "severity": "block",
+        "source": "manual",
+        "target": "paths"
       }
     ],
     "stale_minutes": 15
