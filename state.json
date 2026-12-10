@@ -365,12 +365,9 @@
       "file_sha": "ed28f4dcff0fc841",
       "flags": [],
       "id": "bootstrap",
-      "last_event": "PUBLISHED",
-      "merged_sha": null,
-      "owner": {
-        "human": "feko-salesforce",
-        "session": "feko-bootstrap-2353"
-      },
+      "last_event": "INTEGRATED",
+      "merged_sha": "17bba342079dc96eb52b7552f861d0357493cb33",
+      "owner": null,
       "owns": [
         "*"
       ],
@@ -380,9 +377,9 @@
       "split_from": null,
       "split_into": [],
       "started_at": "2026-12-10T05:53:49.844Z",
-      "status": "in_progress",
+      "status": "done",
       "title": "Bootstrap context and tooling",
-      "updated_at": "2026-12-10T05:58:25.736Z"
+      "updated_at": "2026-12-10T05:58:43.505Z"
     },
     "d360-unification": {
       "acceptance": [

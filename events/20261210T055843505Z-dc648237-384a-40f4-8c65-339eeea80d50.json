@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-10T05:58:43.505Z",
+  "details": {
+    "merged_sha": "17bba342079dc96eb52b7552f861d0357493cb33",
+    "unlocked": [
+      "booth-app-shell",
+      "org-setup",
+      "whatsapp-onboarding"
+    ]
+  },
+  "human": "feko-salesforce",
+  "id": "dc648237-384a-40f4-8c65-339eeea80d50",
+  "message": null,
+  "origin": "cli",
+  "session": "feko-bootstrap-2353",
+  "task": "bootstrap",
+  "type": "INTEGRATED"
+}
