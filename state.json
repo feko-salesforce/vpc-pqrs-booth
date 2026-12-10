@@ -630,8 +630,9 @@
       "description": "See `docs/PLAN.md` \u00a74 (slack-interop).",
       "docs": [
         "AGENTS.md",
-        "docs/PLAN.md",
-        "docs/architecture/slack.md"
+        "docs/PRODUCT.md",
+        "docs/DATA_MODEL.md",
+        "docs/agent/spec.md"
       ],
       "file_sha": "961797a5dcc0f854",
       "flags": [],
@@ -645,13 +646,13 @@
       ],
       "pr": null,
       "published_sha": null,
-      "revision": 2,
+      "revision": 3,
       "split_from": null,
       "split_into": [],
       "started_at": null,
       "status": "todo",
       "title": "Inter-entity coordination in Slack",
-      "updated_at": "2026-12-10T04:48:29.928Z"
+      "updated_at": "2026-12-10T05:58:03.695Z"
     },
     "whatsapp-channel": {
       "acceptance": [
