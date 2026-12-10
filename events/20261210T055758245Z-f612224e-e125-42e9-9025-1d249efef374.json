@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-10T05:57:58.245Z",
+  "details": {
+    "changes": {
+      "docs": {
+        "from": [
+          "AGENTS.md",
+          "docs/PLAN.md",
+          "docs/architecture/data360.md"
+        ],
+        "to": [
+          "AGENTS.md",
+          "docs/DATA_MODEL.md",
+          "docs/ARCHITECTURE.md",
+          "docs/PRODUCT.md"
+        ]
+      }
+    },
+    "revision": 3
+  },
+  "human": "feko-salesforce",
+  "id": "f612224e-e125-42e9-9025-1d249efef374",
+  "message": null,
+  "origin": "cli",
+  "session": null,
+  "task": "d360-unification",
+  "type": "EDITED"
+}

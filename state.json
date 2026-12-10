@@ -400,8 +400,9 @@
       "description": "See `docs/PLAN.md` \u00a74 (d360-unification).",
       "docs": [
         "AGENTS.md",
-        "docs/PLAN.md",
-        "docs/architecture/data360.md"
+        "docs/DATA_MODEL.md",
+        "docs/ARCHITECTURE.md",
+        "docs/PRODUCT.md"
       ],
       "file_sha": "e54e4eb24f88771a",
       "flags": [],
@@ -416,13 +417,13 @@
       ],
       "pr": null,
       "published_sha": null,
-      "revision": 2,
+      "revision": 3,
       "split_from": null,
       "split_into": [],
       "started_at": null,
       "status": "todo",
       "title": "Data 360 entity streams and identity resolution",
-      "updated_at": "2026-12-10T04:48:29.192Z"
+      "updated_at": "2026-12-10T05:57:58.245Z"
     },
     "demo-reset": {
       "acceptance": [
